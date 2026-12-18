@@ -1,0 +1,24 @@
+{
+  "name": "Info Radar — 个人信息流",
+  "short_name": "Info Radar",
+  "description": "低噪音个人信息流：AI 实践风向、社区风向、政策、方向与判断",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f2ec",
+  "theme_color": "#f4f2ec",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "社区风向", "url": "/?tab=community" },
+    { "name": "AI 项目与 Skill", "url": "/?tab=repo" },
+    { "name": "AI 动向", "url": "/?tab=ai" },
+    { "name": "方向与判断", "url": "/?tab=judge" }
+  ]
+}

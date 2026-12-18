@@ -1,0 +1,12 @@
+# 仓库里文本一律 LF，检出时也保持 LF（Windows 上的 Python / Dart / Gradle 都能正确处理）
+* text=auto eol=lf
+
+# Windows 批处理必须是 CRLF
+*.bat text eol=crlf
+
+# 二进制：不要做换行符转换，也不要 diff
+*.png binary
+*.jpg binary
+*.jar binary
+*.apk binary
+*.ico binary

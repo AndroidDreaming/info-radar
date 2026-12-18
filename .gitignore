@@ -1,0 +1,63 @@
+# ---- 密钥与配置：永远不进仓库 ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+key.properties
+*.jks
+*.keystore
+*.p12
+secrets*
+
+# ---- 运行数据（采集结果、缓存、反馈）----
+/*.json
+!/web/*.json
+/output/
+/data/
+/build-seed/
+/_dryrun/
+*.sqlite
+*.db
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# ---- 打包产物 ----
+/build/
+/dist/
+/*.spec
+*.exe
+*.apk
+*.aab
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# ---- 备份与临时文件 ----
+*.bak
+*.bak*
+*.orig
+*.tmp
+_*.py
+/_*/
+
+# ---- Flutter / Android（app/ 下另有更细的 .gitignore）----
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/android/local.properties
+app/android/.gradle/
+app/android/.kotlin/
+app/android/app/.cxx/
+app/*.iml
